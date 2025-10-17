@@ -30,7 +30,7 @@ function Login() {
 
   try {
     const response = await axios.post<JwtResponse>(
-      "http://10.1.1.38:8080/auth/login",
+      "http://10.1.1.38:8080/api/auth/login",
       { username, password }
     );
 
